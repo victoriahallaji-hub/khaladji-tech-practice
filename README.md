@@ -1,1 +1,0 @@
-# khaladji-tech-practice
